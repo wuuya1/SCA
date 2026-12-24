@@ -1,0 +1,5 @@
+numpy==1.23.5
+pandas==1.5.2
+matplotlib==3.6.2
+openpyxl==3.0.10
+imageio==2.22.4
